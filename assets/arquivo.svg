@@ -1,0 +1,32 @@
+<!-- Imagem 900x300, fundo escuro -->
+<svg width="900" height="300" viewBox="0 0 900 300" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <!-- Degradê radial: azul no centro, some nas bordas -->
+    <radialGradient id="glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#1572B6" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#1572B6" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <!-- Fundo escuro com cantos arredondados -->
+  <rect width="900" height="300" rx="20" fill="#0d1117"/>
+  <!-- Brilho azul por cima do fundo -->
+  <ellipse cx="450" cy="150" rx="380" ry="130" fill="url(#glow)"/>
+
+  <!-- Nome grande no centro -->
+  <text x="450" y="150" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="68" font-weight="700" fill="#ffffff">letycia</text>
+  <!-- Subtítulo com letras espaçadas -->
+  <text x="450" y="190" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="15" letter-spacing="6" fill="#8b949e">DESIGN · CODE · CREATE</text>
+
+  <!-- Pílula 1 -->
+  <rect x="318" y="222" width="90" height="28" rx="14" fill="none" stroke="#30363d"/>
+  <text x="363" y="241" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#8b949e">front-end</text>
+  <!-- Pílula 2 -->
+  <rect x="420" y="222" width="70" height="28" rx="14" fill="none" stroke="#30363d"/>
+  <text x="455" y="241" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#8b949e">design</text>
+  <!-- Pílula 3 -->
+  <rect x="502" y="222" width="80" height="28" rx="14" fill="none" stroke="#30363d"/>
+  <text x="542" y="241" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#8b949e">estágio</text>
+</svg>
+
+

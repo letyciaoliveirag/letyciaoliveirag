@@ -1,44 +1,22 @@
 <div align="center">
 
+![Banner](./assets/banner.svg)
 
+</div>
 
+---
 
-## Oi, eu sou a Letycia 👋🏻
+### Sobre mim
 
 Descobri a programação recentemente e me apaixonei por criar com código. Quanto mais aprendo, mais vontade tenho de entender, testar e construir coisas novas, e hoje não me imagino seguindo outro caminho profissional.
 
-Estou estudando desenvolvimento Front-end, com foco em HTML, CSS e JavaScript, e buscando minha primeira oportunidade de estágio na área. Minha experiência com design gráfico também faz parte da minha trajetória e aparece no cuidado que tenho com as interfaces que desenvolvo.
-
-
-
-</div>
-
-
-
-
----
-
-### 🌙 Projetos
-
-**Conversor de Dólar**  
-Converte valores de reais para dólares.  
-[Repositório](https://github.com/letyciaoliveirag/conversor-de-dolar) · [Projeto publicado](https://letyciaoliveirag.github.io/conversor-de-dolar)
-
-**Página 404**  
-Página de erro interativa criada com HTML, CSS e JavaScript.  
-[Repositório](https://github.com/letyciaoliveirag/pagina-404)
-
----
-
-### 🌙 Tecnologias
-
-`HTML` · `CSS` · `JavaScript` · `Git` · `GitHub` · `Figma`
-
----
+Estou estudando desenvolvimento Front-end, com foco em HTML, CSS e JavaScript, e buscando minha primeira oportunidade de estágio na área. Vim do design gráfico, e isso me deu um olhar atento pros detalhes.
 
 <div align="center">
 
-✦ · [GitHub](https://github.com/letyciaoliveirag) · [E-mail](mailto:letyciaoliveirag@gmail.com) · ✦
+![Stack](./assets/stack.svg)
+
+[![GitHub](https://img.shields.io/badge/GitHub-1572B6?style=for-the-badge&logo=github&logoColor=white)](https://github.com/letyciaoliveirag)
+[![E-mail](https://img.shields.io/badge/E--mail-1572B6?style=for-the-badge&logo=gmail&logoColor=white)](mailto:letyciaoliveirag@gmail.com)
 
 </div>
-
