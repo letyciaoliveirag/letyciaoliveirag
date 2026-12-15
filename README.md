@@ -10,7 +10,7 @@
 
 Descobri a programação recentemente e me apaixonei por criar com código. Quanto mais aprendo, mais vontade tenho de entender, testar e construir coisas novas, e hoje não me imagino seguindo outro caminho profissional.
 
-Estou estudando desenvolvimento Front-end, com foco em HTML, CSS e JavaScript, e buscando minha primeira oportunidade de estágio na área. Vim do design gráfico, e isso me deu um olhar atento pros detalhes.
+Estou começando a faculdade de Análise e Desenvolvimento de Sistemas (ADS) na Anhanguera e estudo na Formação Full Stack da Rocketseat, começando pelo front-end, com foco em HTML, CSS e JavaScript. Meu objetivo é me tornar desenvolvedora full stack. Vim do design gráfico, e isso me deu um olhar atento pros detalhes e pra experiência de quem usa.
 
 <div align="center">
 
